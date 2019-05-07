@@ -24,3 +24,5 @@ of the data, which is disentangled if the data contains at least some underlying
 that are independent.
 
 Finally, to help quantify the differences, we develop a new measure of disentanglement.
+
+## [Learning Interpretable Disentangled Representations using Adversarial VAEs](https://arxiv.org/pdf/1904.08491)

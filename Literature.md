@@ -1,16 +1,18 @@
 # Table of Content
 1. [Discovering physical concepts with neural networks](https://github.com/Mr-Pepe/dl4cv/wiki/Literature/_edit#discovering-physical-concepts-with-neural-networks)
-
+1. [beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework](https://github.com/Mr-Pepe/dl4cv/wiki/Literature/_edit#beta-vae-learning-basic-visual-concepts-with-a-constrained-variational-framework)
 
 ## [Discovering physical concepts with neural networks](https://arxiv.org/pdf/1807.10300)
 
 Learning physical formulas.
 Latent variables will be the minimal variable set to solve the problem (e.g. spring constant and damping factor for 1D pendulum)
-  -> Use disentanglement strategies!
+  - Use disentanglement strategies!
 
 Uses well defined input and output of the problem to learn:
-  a) explicitly (readable from latent space) the necessary variables
-  b) implicitly (encoded in the network) the physical functions
+2. explicitly (readable from latent space) the necessary variables
+2. implicitly (encoded in the network) the physical functions
 in a supervised manner
 
-## 
+## [beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework](https://openreview.net/pdf?id=Sy2fzU9gl)
+
+We propose β-VAE, a deep unsupervised generative approach for disentangled factor learning that can automatically discover the independent latent factors of variation in unsupervised data. Our approach is based on the variational autoencoder (VAE) framework.

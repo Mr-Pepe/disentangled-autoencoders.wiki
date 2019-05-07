@@ -1,6 +1,6 @@
 # Table of Content
-1. [Discovering physical concepts with neural networks](https://github.com/Mr-Pepe/dl4cv/wiki/Literature/_edit#discovering-physical-concepts-with-neural-networks)
-1. [beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework](https://github.com/Mr-Pepe/dl4cv/wiki/Literature/_edit#beta-vae-learning-basic-visual-concepts-with-a-constrained-variational-framework)
+1. [Discovering physical concepts with neural networks](https://github.com/Mr-Pepe/dl4cv/wiki/Literature#discovering-physical-concepts-with-neural-networks)
+1. [beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework](https://github.com/Mr-Pepe/dl4cv/wiki/Literature#beta-vae-learning-basic-visual-concepts-with-a-constrained-variational-framework)
 
 ## [Discovering physical concepts with neural networks](https://arxiv.org/pdf/1807.10300)
 

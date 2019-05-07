@@ -16,3 +16,9 @@ in a supervised manner
 ## [beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework](https://openreview.net/pdf?id=Sy2fzU9gl)
 
 We propose β-VAE, a deep unsupervised generative approach for disentangled factor learning that can automatically discover the independent latent factors of variation in unsupervised data. Our approach is based on the variational autoencoder (VAE) framework.
+
+With β > 1 the model is pushed to learn a more efficient latent representation
+of the data, which is disentangled if the data contains at least some underlying factors of variation
+that are independent.
+
+Finally, to help quantify the differences, we develop a new measure of disentanglement.

@@ -26,3 +26,5 @@ that are independent.
 Finally, to help quantify the differences, we develop a new measure of disentanglement.
 
 ## [Learning Interpretable Disentangled Representations using Adversarial VAEs](https://arxiv.org/pdf/1904.08491)
+ In this work, we propose a framework for learning disentangled representations in medical imaging in an unsupervised manner. To our knowledge, this is the first work that analyzes the strength of unsupervised disentan-
+gled feature representations in medical imaging and proposes a framework that is well suited to medical applications. We propose a novel residual adversarial VAE with total correlation constraint This enhances the fidelity of the reconstruction and captures more details that describe better the underlying generative factors.

@@ -1,10 +1,13 @@
 # Table of Content
 
+1. [Deep Learning of Representations: Looking Forward]()
 1. [beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework, 2017](https://github.com/Mr-Pepe/dl4cv/wiki/Literature#beta-vae-learning-basic-visual-concepts-with-a-constrained-variational-framework)
 1. [Isolating sources of disentanglement in variational autoencoders, 2018](https://github.com/Mr-Pepe/dl4cv/wiki/Literature#isolating-sources-of-disentanglement-in-variational-autoencoders)
 1. [Discovering physical concepts with neural networks, Sep 2018](https://github.com/Mr-Pepe/dl4cv/wiki/Literature#discovering-physical-concepts-with-neural-networks)
 1. [Learning Interpretable Disentangled Representations using Adversarial VAEs, Apr 2019](https://github.com/Mr-Pepe/dl4cv/wiki/Literature#learning-interpretable-disentangled-representations-using-adversarial-vaes)
 
+
+## [Deep Learning of Representations: Looking Forward](https://arxiv.org/pdf/1305.0445)
 
 
 ## [beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework](https://openreview.net/pdf?id=Sy2fzU9gl)

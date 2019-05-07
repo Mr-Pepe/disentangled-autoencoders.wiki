@@ -1,6 +1,7 @@
 # Table of Content
 
 1. [beta-VAE: Learning Basic Visual Concepts with a Constrained Variational Framework, 2017](https://github.com/Mr-Pepe/dl4cv/wiki/Literature#beta-vae-learning-basic-visual-concepts-with-a-constrained-variational-framework)
+1. [Isolating sources of disentanglement in variational autoencoders, 2018]()
 1. [Discovering physical concepts with neural networks, Sep 2018](https://github.com/Mr-Pepe/dl4cv/wiki/Literature#discovering-physical-concepts-with-neural-networks)
 1. [Learning Interpretable Disentangled Representations using Adversarial VAEs, Apr 2019](https://github.com/Mr-Pepe/dl4cv/wiki/Literature#learning-interpretable-disentangled-representations-using-adversarial-vaes)
 
@@ -28,3 +29,6 @@ Finally, to help quantify the differences, we develop a new measure of disentang
 ## [Learning Interpretable Disentangled Representations using Adversarial VAEs](https://arxiv.org/pdf/1904.08491)
  In this work, we propose a framework for learning disentangled representations in medical imaging in an unsupervised manner. To our knowledge, this is the first work that analyzes the strength of unsupervised disentan-
 gled feature representations in medical imaging and proposes a framework that is well suited to medical applications. We propose a novel residual adversarial VAE with total correlation constraint This enhances the fidelity of the reconstruction and captures more details that describe better the underlying generative factors.
+
+## [Isolating sources of disentanglement in variational autoencoders](https://arxiv.org/pdf/1802.04942)
+We decompose the evidence lower bound to show the existence of a term measuring the total correlation between latent variables. We use this to motivate our β-TCVAE (Total Correlation Variational Autoencoder), a refinement of the state-of-the-art β-VAE objective for learning disentangled representations, requiring no additional hyperparameters during training.

@@ -25,6 +25,12 @@ Finally, to help quantify the differences, we develop a new measure of disentang
 ## [Isolating sources of disentanglement in variational autoencoders](https://arxiv.org/pdf/1802.04942)
 We decompose the evidence lower bound to show the existence of a term measuring the total correlation between latent variables. We use this to motivate our β-TCVAE (Total Correlation Variational Autoencoder), a refinement of the state-of-the-art β-VAE objective for learning disentangled representations, requiring no additional hyperparameters during training.
 
+ Unsupervised learning of disentangled representations is inherently
+a difficult problem due to the lack of a prior for semantic awareness, but we show some evidence
+in simple datasets with uniform factors that independence between latent variables can be strongly
+related to disentanglement.
+
+
 
 ## [Discovering physical concepts with neural networks](https://arxiv.org/pdf/1807.10300)
 
